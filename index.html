@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Azmain — Bee Site</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Stage 1: Loading / Progress -->
+    <section class="stage" id="stage-loading">
+      <div class="progress-wrap">
+        <div class="progress">
+          <div class="bar"></div>
+        </div>
+        <div class="progress-label">Loading...</div>
+      </div>
+    </section>
+
+    <!-- Stage 2: Bee flies and creates button -->
+    <section class="stage hidden" id="stage-bee-1">
+      <div class="sky">
+        <div class="bee" id="bee1">
+          <div class="body"></div>
+          <div class="wing left"></div>
+          <div class="wing right"></div>
+        </div>
+      </div>
+      <div class="center-ui">
+        <button class="fun-btn" id="btn-buddy"> </button>
+      </div>
+    </section>
+
+    <!-- Stage 3: Boom and typing intro -->
+    <section class="stage hidden" id="stage-intro">
+      <div class="boom" id="boom"></div>
+      <div class="typing-screen">
+        <pre id="intro-text" class="typewriter"></pre>
+      </div>
+    </section>
+
+    <!-- Stage 4: Bee appears again then new entrance -->
+    <section class="stage hidden" id="stage-bee-2">
+      <div class="sky">
+        <div class="bee" id="bee2">
+          <div class="body"></div>
+          <div class="wing left"></div>
+          <div class="wing right"></div>
+        </div>
+      </div>
+      <div class="center-ui">
+        <button class="fun-btn" id="btn-click-here">Click Here</button>
+      </div>
+    </section>
+
+    <!-- Stage 5: Language choice and main typed about -->
+    <section class="stage hidden" id="stage-about">
+      <div class="lang-choose">
+        <button class="lang" data-lang="bn">বাংলা</button>
+        <button class="lang" data-lang="en">English</button>
+      </div>
+
+      <div class="about-box">
+        <pre id="about-text" class="typewriter"></pre>
+        <div class="timer-row">
+          <div id="countdown">20</div>
+          <div class="timer-bar"><div id="timer-progress"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stage 6: Game IDs choice -->
+    <section class="stage hidden" id="stage-games">
+      <div class="question">Hey you wanna know about my game id's???</div>
+      <div class="choices">
+        <button id="yes-games" class="pill">Yes</button>
+        <button id="no-games" class="pill">No</button>
+      </div>
+
+      <div id="games-output" class="games-output hidden"></div>
+
+      <div id="feedback-form" class="hidden">
+        <label>Hey put your name here</label>
+        <input id="visitor-name" placeholder="Your name" />
+        <label>Rate 1-5</label>
+        <input id="visitor-rate" type="number" min="1" max="5" />
+        <button id="submit-rate" class="pill">Submit</button>
+      </div>
+
+      <div id="thanks" class="hidden"></div>
+    </section>
+
+    <!-- Final Stage -->
+    <section class="stage hidden" id="stage-final">
+      <div class="final-wrap">
+        <button id="final-reveal" class="big-btn">Click Here</button>
+        <div id="final-text" class="hidden">Everything Was Made By Azmain & Chatgpt</div>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
